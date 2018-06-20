@@ -20,7 +20,7 @@ The `.` is needed before any class method like `drawCanvas`.
 
 ---
 
-The functions `RmLink`, `addLink`, and `addLink` handle links from `<A>` to `<B>`, and they require the explicit parent class of both `<A>` and `<B>`.
+The functions `RmLink`, `addLink`, and `addLink` handle links from function `<A>` to function `<B>`, and they require the explicit parent class of both `<A>` and `<B>`.
 
 - `call RmLink(<parent A>, <parent B>, <A>, <B>)`
   - The `<parent A>` or `<parent B>` can be any class name or the top-level "legend"
