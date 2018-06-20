@@ -32,9 +32,9 @@ The functions `RmLink`, `addLink`, and `addLink` handle links from function `<A>
     - `"return"` for a function with return value
     - `"callback"` for a callback function call
     - `"event"` for an event handler call
-- `call AddLinks(<link type>, <parent A>, <parent B>, <pairs>)`
+- `call AddLinks(<link type>, <parent A>, <parent B>, <links>)`
   - The `<parent A>`, `<parent B>` behave as in `RmLink` or `AddLink`
-  - The `<pairs>` is an array of arrays of the following format:
+  - The `<links>` is an array of arrays of the following format:
     - Either `[<A>, <B>, <optional link type>]`
        - The `<optional link type>` overwrites the `<link type>`
     - Or `[<A>, <B>]`
